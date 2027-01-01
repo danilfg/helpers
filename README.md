@@ -8,6 +8,7 @@ A collection of useful tools, repositories, guides and examples for developers.
 
 ### Frontend & UI
 
+- [Unslop Dashboard](frontend/unslop-dashboard/README.md) — Claude skill for dashboard redesign, design tokens, charts, installation, prompts and browser QA.
 - [UI, Animation & Motion Graphics](frontend/animation/README.md) — 14 repositories, purpose, upstream examples and practical use cases.
 
 ### AI & Machine Learning
