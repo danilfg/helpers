@@ -12,6 +12,8 @@ A collection of useful tools, repositories, guides and examples for developers.
 
 ### AI & Machine Learning
 
+- [Unsloth Creative Studio](ai/unsloth-creative-studio/README.md) — local desktop tools for text, images, video, speech and transcription; supported models, setup and limitations.
+- [Local Russian TTS & Audio QA](ai/local-russian-tts/README.md) — F5-TTS_RUSSIAN, pronunciation dictionaries, faster-whisper word timestamps, FFmpeg loudness normalization and license constraints.
 - [Muse Glimmer 1.5 30B — Ora GGUF and 1.9bpw OR](ai/muse-glimmer-gguf/README.md) — 6.61 GB text checkpoint, GGUF, ora-vllm, ExLlamaV3, benchmark caveats and vision requirements.
 - [Qwen-Audio-4 — Live, ASR and TTS](ai/qwen-audio-4/README.md) — full-duplex voice agents, multilingual transcription and synthesis, benchmarks and cloud API use cases.
 - [GLM-5.4 — GSQ-RCO GGUF](ai/glm-5-4-gguf/README.md) — 743B MoE compressed weights, storage requirements and unverified consumer GPU claims.
@@ -19,8 +21,8 @@ A collection of useful tools, repositories, guides and examples for developers.
 - [Agentic AI, Automation & Startup Research](ai/agentic-ai-and-startups/README.md) — AI agent and Claude Code courses, reusable n8n workflows, Pomerado and Skydive comparison, Reddit market research and hands-on examples.
 - [Speech Recognition](ai/speech-recognition/README.md) — TinyASR: lightweight offline transcription, model downloads, browser demo, benchmarks and usage examples.
 - [AI Video Editing](ai/video-editing/README.md) — FFmpeg, HyperFrames, Remotion, gdown, Claude Code and GPT-6.3 Astra; editing workflow and prompts.
-- [AI Video Generation](ai/video-generation/README.md) — MiniMax H3, ComfyUI, Wan 2.2, LTX 2.5, HunyuanVideo 1.5, PixRenderer, Seedance 2.6 Flash and MAGI-2.5; model links, examples and local deployment considerations.
-- [AI Video Production Workflow](ai/video-production-workflow/README.md) — Claude, Nano Banana, Kling and ElevenLabs; script-to-voiceover workflow, character consistency and example prompts.
+- [AI Video Generation](ai/video-generation/README.md) — MiniMax H3, ComfyUI, Wan 2.2, LTX 2.5, HunyuanVideo 1.5, PixRenderer, Seedance 2.6 Flash, MAGI-2 and MAGI-2.5; model links, examples and local deployment considerations.
+- [AI Video Production Workflow](ai/video-production-workflow/README.md) — Claude, Nano Banana, Kling and ElevenLabs; script-to-voiceover workflow, character consistency, an AI content dashboard demo and example prompts.
 
 ### Hardware & Homelab
 

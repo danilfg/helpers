@@ -81,6 +81,12 @@ Use the narration from the shot list as text-to-speech input. Select a voice you
 - Check visual continuity, audio intelligibility, pacing, text legibility and export aspect ratio (9:16 for this example).
 - Review the services' current limits, costs, privacy policies, commercial-use terms and platform disclosure requirements before publishing.
 
+## AI content workflow dashboard (event announcement)
+
+A public Threads post advertised a demonstration of an AI content workflow and a free live class titled **Your 2027 AI Business Dashboard** on Luma, scheduled for January 10, 2027 at 6 PM Eastern Time. The announcement attributes the session to `karima.digital`. The available screenshot did not include a complete registration URL; availability, agenda and event details were not independently verified.
+
+The general concept is a dashboard that organizes content production and keeps the stages of a workflow visible, rather than a standalone AI model. The announcement does not establish specific features, integrations or implementation details. The registration link is omitted rather than guessed.
+
 ## Sources
 
 - Inspiration: Threads post by [@kedvi.studio](https://www.threads.com/@kedvi.studio) and continuity tip by [@artem.ai_reels](https://www.threads.com/@artem.ai_reels), supplied as a screenshot; links lead to profiles, not the exact post.

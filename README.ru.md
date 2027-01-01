@@ -12,6 +12,8 @@
 
 ### ИИ и машинное обучение
 
+- [Unsloth Creative Studio](ai/unsloth-creative-studio/README.ru.md) — локальные инструменты для текста, изображений, видео, речи и транскрипции; модели, запуск и ограничения.
+- [Локальная русская озвучка и контроль качества звука](ai/local-russian-tts/README.ru.md) — F5-TTS_RUSSIAN, словари ударений, временные метки faster-whisper, нормализация FFmpeg и лицензии.
 - [Muse Glimmer 1.5 30B — Ora GGUF и 1.9bpw OR](ai/muse-glimmer-gguf/README.ru.md) — текстовый чекпоинт 6,61 ГБ, GGUF, ora-vllm, ExLlamaV3, ограничения бенчмарков и требования для изображений.
 - [Qwen-Audio-4 — Live, ASR и TTS](ai/qwen-audio-4/README.ru.md) — полнодуплексные голосовые агенты, многоязычная транскрипция и синтез, бенчмарки и API.
 - [GLM-5.4 — GSQ-RCO GGUF](ai/glm-5-4-gguf/README.ru.md) — сжатые веса MoE на 743 млрд параметров, требования к хранению и неподтверждённый запуск на потребительских GPU.
@@ -19,8 +21,8 @@
 - [Агентный ИИ, автоматизация и поиск стартап-идей](ai/agentic-ai-and-startups/README.ru.md) — курсы по ИИ-агентам и Claude Code, шаблоны n8n, сравнение Pomerado и Skydive, исследование Reddit и практические примеры.
 - [Распознавание речи](ai/speech-recognition/README.ru.md) — TinyASR: компактная офлайн-транскрипция, модели, веб-демо, сравнение точности и примеры применения.
 - [Видеомонтаж с ИИ](ai/video-editing/README.ru.md) — FFmpeg, HyperFrames, Remotion, gdown, Claude Code и GPT-6.3 Astra; процесс монтажа, команды и промпты.
-- [Генерация видео с ИИ](ai/video-generation/README.ru.md) — MiniMax H3, ComfyUI, Wan 2.2, LTX 2.5, HunyuanVideo 1.5, PixRenderer, Seedance 2.6 Flash и MAGI-2.5; ссылки на модели, примеры и особенности локального запуска.
-- [Создание видео с ИИ: от сценария до озвучки](ai/video-production-workflow/README.ru.md) — Claude, Nano Banana, Kling и ElevenLabs; конвейер создания ролика, постоянство персонажа и примеры промптов.
+- [Генерация видео с ИИ](ai/video-generation/README.ru.md) — MiniMax H3, ComfyUI, Wan 2.2, LTX 2.5, HunyuanVideo 1.5, PixRenderer, Seedance 2.6 Flash, MAGI-2 и MAGI-2.5; ссылки на модели, примеры и особенности локального запуска.
+- [Создание видео с ИИ: от сценария до озвучки](ai/video-production-workflow/README.ru.md) — Claude, Nano Banana, Kling и ElevenLabs; конвейер создания ролика, постоянство персонажа, демо панели управления контентом и примеры промптов.
 
 ### Оборудование и домашняя лаборатория
 

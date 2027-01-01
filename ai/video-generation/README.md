@@ -18,6 +18,7 @@ A curated collection of tools and released video models for generating new foota
 | [PixRenderer](https://github.com/Enderfga/PixRenderer) | Streams styled video from structural references. | Render a gray-box camera move with realistic materials. |
 | [Seedance 2.6 Flash](https://dreamina.capcut.com/) · [Pricing](https://dreamina.capcut.com/seedance/seedance-2-6-price) | Hosted video generation for rapid, lower-cost draft clips. | Test multiple short product shots before choosing a final take. |
 | [MAGI-2.5](https://higgsfield.ai/magi/2-5) · [Guide](https://higgsfield.ai/blog/magi-2-5-on-higgsfield) | Cloud-based multimodal generation, audio, video editing and extension. | Restyle an original animated scene or extend a product shot. |
+| [MAGI-2](https://github.com/SandAI-org/MAGI-2) · [Weights](https://huggingface.co/sand-ai/MAGI-2) | Downloadable audio-video model with restricted non-commercial licensing and high hardware requirements. | Non-commercial synchronized dialogue test. |
 
 ## Upstream examples and quick starts
 
@@ -152,6 +153,33 @@ A hosted multimodal video model for creating original scenes, advertising footag
 For production, check character consistency, camera movement, lip sync, unwanted visual artifacts and rights to uploaded assets. The documented workflow uses a hosted service; local MAGI-2.5 weights or ComfyUI support are not established here.
 
 Discovery: user-provided Threads screenshots from @promty_tochka. Specifications and prices were checked against Higgsfield's official guide and model listing; the examples were not rendered or tested.
+
+### MAGI-2 (Sand AI, downloadable weights)
+
+[Inference code](https://github.com/SandAI-org/MAGI-2) · [Weights](https://huggingface.co/sand-ai/MAGI-2) · [Video decoder](https://huggingface.co/sand-ai/MAGI-2-TurboVAED) · [License](https://huggingface.co/sand-ai/MAGI-2/blob/main/LICENSE)
+
+Released on December 29, 2026, MAGI-2 is distinct from the hosted MAGI-2.5 service above. The 482B-parameter mixture-of-experts model activates about 27B parameters per token and produces video and synchronized audio together. It accepts text (T2V), an initial image (I2V) or reference images, video and audio (R2V).
+
+| Specification | Published details |
+| --- | --- |
+| Output | 540p or 720p, 12.5 or 25 fps; upstream documents a 30-second 720p run |
+| Original deployment | 8 GPUs with approximately 240 GB VRAM each |
+| Checkpoints | Approximately 1 TB altogether, including text encoder and VAEs |
+| Other runtimes | vLLM-Omni and SGLang; consult their multi-GPU and quantization guides |
+| License | MAGI Model Community License Agreement v1.0; restricted open weights |
+
+**Licensing:** the release is available for qualifying non-commercial purposes under its acceptable-use terms. Any commercial use, including internal evaluation by a for-profit company or hosted access, requires a separate written license. Training, fine-tuning or distilling other models with MAGI-2 or its results also requires permission. Check redistribution requirements and the license for each separately sourced component. It is not unrestricted open-source software or a consumer-GPU model.
+
+**Example (non-commercial test):** using compatible infrastructure and accepted license terms, follow the upstream checkpoint setup and run the provided demo:
+
+```bash
+git clone https://github.com/SandAI-org/MAGI-2.git
+cd MAGI-2
+# Download the checkpoints and prepare the documented CUDA environment.
+bash scripts/run_demo.sh
+```
+
+A test scene could depict a fictional character speaking one original sentence while rain falls outside. Evaluate lip synchronization, speech clarity and continuity; generation quality is not guaranteed. The above requirements refer to the author's configuration, not a local benchmark.
 
 ## Example prompts
 
