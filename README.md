@@ -30,6 +30,8 @@ A collection of useful tools, repositories, guides and examples for developers.
 
 ### Content Creation
 
+- [AI design prompts for clean graphics](content-creation/ai-design-prompts/README.md) — seven reusable prompts for editorial posts, product ads, typographic posters, flyers, infographics, brand imagery and YouTube thumbnails; examples and QA checklist.
+
 - [AI content planner with human approval](content-creation/ai-content-planner/README.md) — weekly AI planning, drag-and-drop calendar, in-card approval, revision-safe workflow, prompts and architecture examples.
 
 - [Migoo — AI video agent and creator opportunities](content-creation/migoo/README.md) — vertical short dramas, AI ads, CPP, unverified $100-per-post claim, video challenge, example prompt and sources.
