@@ -22,7 +22,7 @@
 - [Агентный ИИ, автоматизация и поиск стартап-идей](ai/agentic-ai-and-startups/README.ru.md) — курсы по ИИ-агентам и Claude Code, шаблоны n8n, сравнение Pomerado и Skydive, исследование Reddit и практические примеры.
 - [Распознавание речи](ai/speech-recognition/README.ru.md) — TinyASR: компактная офлайн-транскрипция, модели, веб-демо, сравнение точности и примеры применения.
 - [Видеомонтаж с ИИ](ai/video-editing/README.ru.md) — FFmpeg, HyperFrames, Remotion, gdown, Claude Code и GPT-6.3 Astra; процесс монтажа, команды и промпты.
-- [Генерация видео с ИИ](ai/video-generation/README.ru.md) — MiniMax H3, ComfyUI, Wan 2.2, LTX 2.5, HunyuanVideo 1.5, PixRenderer, Seedance 2.6 Flash, MAGI-2 и MAGI-2.5; ссылки на модели, примеры и особенности локального запуска.
+- [Генерация видео с ИИ](ai/video-generation/README.ru.md) — MiniMax H3, ComfyUI, Wan 2.2, LTX 2.5, HunyuanVideo 1.5, PixRenderer, Seedance 2.6 Flash, MAGI-2, MAGI-2.5 и Awesome Kling 4.5 Prompts; ссылки на модели, примеры и особенности локального запуска.
 - [Создание видео с ИИ: от сценария до озвучки](ai/video-production-workflow/README.ru.md) — Claude, Nano Banana, Kling и ElevenLabs; конвейер создания ролика, постоянство персонажа, демо панели управления контентом и примеры промптов.
 
 ### Оборудование и домашняя лаборатория
