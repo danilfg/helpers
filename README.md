@@ -30,6 +30,8 @@ A collection of useful tools, repositories, guides and examples for developers.
 
 ### Content Creation
 
+- [AI content planner with human approval](content-creation/ai-content-planner/README.md) — weekly AI planning, drag-and-drop calendar, in-card approval, revision-safe workflow, prompts and architecture examples.
+
 - [Migoo — AI video agent and creator opportunities](content-creation/migoo/README.md) — vertical short dramas, AI ads, CPP, unverified $100-per-post claim, video challenge, example prompt and sources.
 
 - [Automated Reels editing with Claude](content-creation/claude-reels-automation/README.md) — Cowork, Claude Code skills, folder layout, FFmpeg and Whisper, supervised Trial Reel publishing, QA checklist and official sources.
