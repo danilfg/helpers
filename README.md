@@ -22,7 +22,7 @@ A collection of useful tools, repositories, guides and examples for developers.
 - [Agentic AI, Automation & Startup Research](ai/agentic-ai-and-startups/README.md) — AI agent and Claude Code courses, reusable n8n workflows, Pomerado and Skydive comparison, Reddit market research and hands-on examples.
 - [Speech Recognition](ai/speech-recognition/README.md) — TinyASR: lightweight offline transcription, model downloads, browser demo, benchmarks and usage examples.
 - [AI Video Editing](ai/video-editing/README.md) — FFmpeg, HyperFrames, Remotion, gdown, Claude Code and GPT-6.3 Astra; editing workflow and prompts.
-- [AI Video Generation](ai/video-generation/README.md) — MiniMax H3, ComfyUI, Wan 2.2, LTX 2.5, HunyuanVideo 1.5, PixRenderer, Seedance 2.6 Flash, MAGI-2 and MAGI-2.5; model links, examples and local deployment considerations.
+- [AI Video Generation](ai/video-generation/README.md) — MiniMax H3, ComfyUI, Wan 2.2, LTX 2.5, HunyuanVideo 1.5, PixRenderer, Seedance 2.6 Flash, MAGI-2, MAGI-2.5 and Awesome Kling 4.5 Prompts; model links, examples and local deployment considerations.
 - [AI Video Production Workflow](ai/video-production-workflow/README.md) — Claude, Nano Banana, Kling and ElevenLabs; script-to-voiceover workflow, character consistency, an AI content dashboard demo and example prompts.
 
 ### Hardware & Homelab
