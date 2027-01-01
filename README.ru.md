@@ -12,6 +12,7 @@
 
 ### ИИ и машинное обучение
 
+- [Marrow — локальное обучение и запуск моделей](ai/marrow/README.ru.md) — Blood, формат MRW1, конвертация GGUF, гибридный запуск MoE, тесты загрузки и ограничения.
 - [Unsloth Creative Studio](ai/unsloth-creative-studio/README.ru.md) — локальные инструменты для текста, изображений, видео, речи и транскрипции; модели, запуск и ограничения.
 - [Локальная русская озвучка и контроль качества звука](ai/local-russian-tts/README.ru.md) — F5-TTS_RUSSIAN, словари ударений, временные метки faster-whisper, нормализация FFmpeg и лицензии.
 - [Muse Glimmer 1.5 30B — Ora GGUF и 1.9bpw OR](ai/muse-glimmer-gguf/README.ru.md) — текстовый чекпоинт 6,61 ГБ, GGUF, ora-vllm, ExLlamaV3, ограничения бенчмарков и требования для изображений.
