@@ -30,6 +30,8 @@
 
 ### Создание контента
 
+- [AI-контент-планировщик с согласованием публикаций](content-creation/ai-content-planner/README.ru.md) — недельный AI-план, календарь с drag-and-drop, апрув в карточке, версии, промпты и архитектура.
+
 - [Migoo — ИИ-видеоагент и возможности для авторов](content-creation/migoo/README.ru.md) — вертикальные сериалы, ИИ-реклама, CPP, проверка заявления о $100 за пост, видеоконкурс, промпт и источники.
 
 - [Автоматизация монтажа Reels с Claude](content-creation/claude-reels-automation/README.ru.md) — Cowork, навыки Claude Code, структура папок, FFmpeg и Whisper, публикация Trial Reels с проверкой, контроль качества и официальные источники.
