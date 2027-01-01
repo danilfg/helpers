@@ -13,6 +13,7 @@ A collection of useful tools, repositories, guides and examples for developers.
 
 ### AI & Machine Learning
 
+- [AI Tools for Video, Diagrams, CAD, Agents & Finance](ai/creative-and-productivity-tools/README.md) — HyperFrames, Diagram Design, text-to-cad, OpenDots and a verified self-hosted finance alternative; use cases and limitations.
 - [Marrow — local model training and inference](ai/marrow/README.md) — Blood, MRW1 model format, GGUF conversion, hybrid MoE inference, loading benchmarks and limitations.
 - [Unsloth Creative Studio](ai/unsloth-creative-studio/README.md) — local desktop tools for text, images, video, speech and transcription; supported models, setup and limitations.
 - [Local Russian TTS & Audio QA](ai/local-russian-tts/README.md) — F5-TTS_RUSSIAN, pronunciation dictionaries, faster-whisper word timestamps, FFmpeg loudness normalization and license constraints.

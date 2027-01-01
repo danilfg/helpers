@@ -13,6 +13,7 @@
 
 ### ИИ и машинное обучение
 
+- [ИИ-инструменты для видео, диаграмм, CAD, агентов и финансов](ai/creative-and-productivity-tools/README.ru.md) — HyperFrames, Diagram Design, text-to-cad, OpenDots и проверенная self-hosted альтернатива для финансов; примеры и ограничения.
 - [Marrow — локальное обучение и запуск моделей](ai/marrow/README.ru.md) — Blood, формат MRW1, конвертация GGUF, гибридный запуск MoE, тесты загрузки и ограничения.
 - [Unsloth Creative Studio](ai/unsloth-creative-studio/README.ru.md) — локальные инструменты для текста, изображений, видео, речи и транскрипции; модели, запуск и ограничения.
 - [Локальная русская озвучка и контроль качества звука](ai/local-russian-tts/README.ru.md) — F5-TTS_RUSSIAN, словари ударений, временные метки faster-whisper, нормализация FFmpeg и лицензии.
