@@ -19,8 +19,42 @@ A curated collection of tools and released video models for generating new foota
 | [Seedance 2.6 Flash](https://dreamina.capcut.com/) · [Pricing](https://dreamina.capcut.com/seedance/seedance-2-6-price) | Hosted video generation for rapid, lower-cost draft clips. | Test multiple short product shots before choosing a final take. |
 | [MAGI-2.5](https://higgsfield.ai/magi/2-5) · [Guide](https://higgsfield.ai/blog/magi-2-5-on-higgsfield) | Cloud-based multimodal generation, audio, video editing and extension. | Restyle an original animated scene or extend a product shot. |
 | [MAGI-2](https://github.com/SandAI-org/MAGI-2) · [Weights](https://huggingface.co/sand-ai/MAGI-2) | Downloadable audio-video model with restricted non-commercial licensing and high hardware requirements. | Non-commercial synchronized dialogue test. |
+| [Awesome Kling 4.5 Prompts](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts) | Searchable animation prompt gallery with previews and agent-friendly retrieval. | Prototype a multi-shot ink-wash sequence. |
 
 ## Upstream examples and quick starts
+
+### Awesome Kling 4.5 Prompts (Wizstar)
+
+[Repository](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts) · [Prompting guide](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/docs/KLING_4_5_PROMPTING_GUIDE.md) · [Agent skill](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/SKILL.md) · [Data licensing](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/DATA_LICENSE.md)
+
+A public reference gallery for designing animation prompts for Kling 4.5, rather than a standalone video model. The maintainers report 200 source-verified prompts and 13 visual categories, including cel animation, stylized CGI, ink wash, pencil sketches, stop-motion, motion graphics and pixel art. The collection includes video previews and time-coded shot descriptions; Kling 4.5 supports up to 45 seconds per generation according to the gallery. Longer archived examples may be extended edits.
+
+**Local prompt search (Node.js 20+):**
+
+```bash
+git clone https://github.com/WizstarOfficial/awesome-kling-4.5-prompts.git
+cd awesome-kling-4.5-prompts
+node scripts/search.mjs styles
+node scripts/search.mjs search "ink wash" --lang en --limit 5 --json
+node scripts/search.mjs get 2131720079981310390 --raw
+```
+
+For Claude Code, Cursor, Codex or a retrieval pipeline, start with [llms.txt](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/blob/main/llms.txt) and inspect the skill before using it. Filter `data/index.json` first, then retrieve only selected records from `prompts/<id>.txt` or `data/prompts/<id>.json` instead of loading the entire dataset into context.
+
+**Original illustrative prompt (15 seconds):**
+
+```text
+Ink-wash animation, 16:9, soft gray palette with a single turquoise accent.
+0–5s: Wide view of a quiet harbor at dawn; a paper boat drifts toward the camera.
+5–10s: Low tracking shot following the boat among gentle ripples.
+10–15s: Slow pullback as morning light spreads across the water.
+Keep the boat's shape and palette consistent across cuts.
+Water and wind ambience only; no music or on-screen text.
+```
+
+Use cases: short animated stories, visual explainers, style exploration and storyboard prototyping. Inspect a draft for continuity, framing, pacing and unwanted artifacts before producing the final version.
+
+**Limitations:** the repository code is MIT-licensed and its original curated metadata and guides are CC BY 4.0; third-party prompts and previews retain their respective copyrights. A free gallery is not a promise of free Kling generation. The CLI and video generation have not been independently tested here.
 
 ### MiniMax H3
 
